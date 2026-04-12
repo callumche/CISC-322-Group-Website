@@ -8,7 +8,7 @@ function App() {
   const reports = [
     { id: "A1", pdf: "files/reportA1.pdf", slides: "files/slidesA1.pdf", video: "9squ1uApOtY" },
     { id: "A2", pdf: "files/reportA2.pdf", slides: "files/slidesA2.pdf", video: "1UWYg1sQFu8" },
-    { id: "A3 - Coming soon", pdf: "files/reportA3.pdf", slides: "files/slidesA3.pdf", video: "VIDEO_ID_A3" },
+    { id: "A3", pdf: "files/reportA3.pdf", slides: "files/slidesA3.pdf", video: "pFNA9fv3iPk" },
   ];
 
   const teamMembers = [
